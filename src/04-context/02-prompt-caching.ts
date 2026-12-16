@@ -28,7 +28,7 @@ function logCacheTelemetry(
 ) {
     const cached     = usage.inputTokenDetails?.cacheReadTokens ?? 0; // En Caliente
     const totalInput = usage.inputTokens ?? 0; // Total de tokens de entrada utilizados.
-    const output     = usage.outputTokens ?? 0; // Total de tokebs de salida utilizados.
+    const output     = usage.outputTokens ?? 0; // Total de tokens de salida utilizados.
 
     console.log(`\n📊 [TELEMETRÍA - ${label}] (${durationMS}ms)`);
     console.log(`· Tokens de entrada totales: ${totalInput}`);

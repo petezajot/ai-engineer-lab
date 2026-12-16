@@ -22,7 +22,7 @@ const infrastructureDatabase: Record<string, DbInfrastructure> = {
     'srv-auth-02': { status: 'healthy', cpu: 22, memory: 41, restartCount: 1 },
 };
 
-var incidentTickets = [];
+var incidentTickets: any[] = [];
 
 const server = new McpServer({
     name: 'omniops-mcp-server',

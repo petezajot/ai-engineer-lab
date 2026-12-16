@@ -17,8 +17,8 @@ Laboratorio práctico interactivo para formarse como **Lead / Staff Full-Stack A
 
 ### 🧭 Plan del Módulo 05 (RAG Avanzado con pgvector)
 
-- [ ] **5.1 Embeddings** — vectores, similitud coseno, asimetría consulta/documento, dimensión y coste → `src/05-rag/01-embeddings.ts`
-- [ ] **5.2 Búsqueda vectorial con pgvector** — `vector(n)` vs `halfvec(n)`, operadores `<->` `<#>` `<=>`, HNSW vs IVFFlat, filtros → `src/05-rag/02-pgvector.ts`
+- [x] **5.1 Embeddings** — vectores, similitud coseno, asimetría consulta/documento, dimensión y coste → `src/05-rag/01-embeddings.ts`
+- [x] **5.2 Búsqueda vectorial con pgvector** — `vector(n)` vs `halfvec(n)`, operadores `<->` `<#>` `<=>`, HNSW vs IVFFlat, filtros → `src/05-rag/02-pgvector.ts`
 - [ ] **5.3 Búsqueda híbrida** — léxica (`tsvector`/BM25) + vectorial, fusión RRF, reranking → `src/05-rag/03-hybrid.ts`
 - [ ] **5.4 Desafío** — RAG end-to-end sobre documentos propios → `src/05-rag/challenge.ts`
 
